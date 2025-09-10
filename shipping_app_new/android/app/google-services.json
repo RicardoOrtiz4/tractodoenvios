@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "686097105021",
+    "firebase_url": "https://shippingtractodo-default-rtdb.firebaseio.com",
+    "project_id": "shippingtractodo",
+    "storage_bucket": "shippingtractodo.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:686097105021:android:318a861aed85709ae1f114",
+        "android_client_info": {
+          "package_name": "com.example.shipping_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA0tWyFSmlnVVGr20YuGN8t5wJt1Pv21l8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:686097105021:android:5107f33c522771f7e1f114",
+        "android_client_info": {
+          "package_name": "com.example.shipping_app_new"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA0tWyFSmlnVVGr20YuGN8t5wJt1Pv21l8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
